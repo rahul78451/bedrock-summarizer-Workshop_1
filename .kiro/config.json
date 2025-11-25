@@ -1,0 +1,8 @@
+{
+  "project_name": "bedrock-summarizer-Workshop_1",
+  "description": "Micro-tool for text summarization using Amazon Bedrock Titan model.",
+  "author": "rahul78451",
+  "week": 1,
+  "tool_type": "micro-tool",
+  "kiro_used": true
+}
